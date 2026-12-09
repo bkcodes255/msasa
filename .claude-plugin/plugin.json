@@ -1,0 +1,10 @@
+{
+  "name": "msasa",
+  "version": "1.0.0",
+  "description": "A writing harness for Claude: drafts, edits and detects AI-slop, with per-genre layers, voice preservation and a never-invent-facts rule.",
+  "author": { "name": "Brian Kileo", "url": "https://github.com/bkcodes255" },
+  "homepage": "https://github.com/bkcodes255/msasa",
+  "repository": "https://github.com/bkcodes255/msasa",
+  "license": "MIT",
+  "keywords": ["writing", "editing", "copywriting", "ai-slop", "humanizer", "voice"]
+}

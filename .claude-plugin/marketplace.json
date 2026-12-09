@@ -1,0 +1,12 @@
+{
+  "name": "msasa",
+  "description": "Msasa, a writing harness for Claude",
+  "owner": { "name": "Brian Kileo", "url": "https://github.com/bkcodes255" },
+  "plugins": [
+    {
+      "name": "msasa",
+      "source": "./",
+      "description": "Write, edit and detect AI-slop with per-genre layers, voice preservation and a never-invent-facts rule."
+    }
+  ]
+}
